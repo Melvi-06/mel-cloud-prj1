@@ -40,8 +40,7 @@ jobs:
       # Step 5: Deploy frontend to AWS S3
       - name: Deploy to AWS S3
         run: aws s3 sync . s3://mel-task01/
-             --exclude ".git/*" \
-             --exclude ".github/*"
+        
       # Step 6: Deployment confirmation
       - name: Deployment Completed
         run: echo "Frontend deployed successfully!"
