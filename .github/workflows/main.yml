@@ -39,8 +39,8 @@ jobs:
 
       # Step 5: Deploy frontend to AWS S3
       - name: Deploy to AWS S3
-        run: aws s3 sync ./student-management-frontend/ s3://mel-task01/
+        run: aws s3 sync .s3://mel-task01/
 
       # Step 6: Deployment confirmation
       - name: Deployment Completed
-        run: echo "Student Management Frontend deployed successfully!"
+        run: echo "Frontend deployed successfully!"
